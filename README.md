@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Hi, I'm Diogo 👋
+<img src="./banner.png" width="100%" alt="Diogo's personal banner">
 
 ### Full-Stack Developer | Game Development | AI & Machine Learning
 
