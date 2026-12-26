@@ -204,13 +204,14 @@ Previous projects that contributed to my development experience.
 
 ---
 
-##  GitHub Activity
+
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Dioguinho-max&show_icons=true&theme=dark&hide_border=true&title_color=00C853&icon_color=00C853" height="170"/>
+<img src="https://github-stats-extended.vercel.app/api?username=Dioguinho-max&show_icons=true&theme=dark&hide_border=true&title_color=00C853&icon_color=00C853" height="170" alt="GitHub Stats"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dioguinho-max&layout=compact&theme=dark&hide_border=true&title_color=00C853" height="170"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Dioguinho-max&layout=compact&theme=dark&hide_border=true&title_color=00C853" height="170" alt="Top Languages"/>
 
 </div>
 
