@@ -37,7 +37,7 @@ I'm currently focused on developing **NeuroDrive**, an independent
 
 ---
 
-## 🏎️ Featured Project — NeuroDrive 2.0
+##  Featured Project — NeuroDrive 2.0
 
 <div align="center">
 
@@ -121,7 +121,7 @@ vehicle simulation and an interactive career mode.
 
 ---
 
-## 🏆 Achievements
+##  Achievements
 
 ### Gold Medal — ONIA 2026
 
@@ -142,7 +142,7 @@ mathematics and computational problem-solving.
 
 ---
 
-## 📂 Other Projects
+##  Other Projects
 
 Previous projects that contributed to my development experience.
 
@@ -156,7 +156,7 @@ Previous projects that contributed to my development experience.
 
 ---
 
-## 🛠️ Technical Skills
+##  Technical Skills
 
 ### Programming Languages
 
@@ -191,7 +191,7 @@ Previous projects that contributed to my development experience.
 
 ---
 
-## 📚 Currently Learning
+##  Currently Learning
 
 - Computer Science
 - Advanced Machine Learning
@@ -204,7 +204,7 @@ Previous projects that contributed to my development experience.
 
 ---
 
-## 📊 GitHub Activity
+##  GitHub Activity
 
 <div align="center">
 
@@ -216,7 +216,7 @@ Previous projects that contributed to my development experience.
 
 ---
 
-## 📫 Contact
+##  Contact
 
 [![GitHub](https://img.shields.io/badge/GitHub-Dioguinho--max-181717?style=for-the-badge&logo=github)](https://github.com/Dioguinho-max)
 
